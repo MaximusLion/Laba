@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 name: flutter_application_2
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
@@ -20,6 +21,15 @@ version: 1.0.0+1
 
 environment:
   sdk: ^3.9.2
+=======
+name: weather_heat_index_app
+description: "Flutter погодное приложение с расчетом индекса жары"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+>>>>>>> Stashed changes
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -30,14 +40,32 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+<<<<<<< Updated upstream
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+=======
+  
+  http: ^1.1.0
+  
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  url_launcher: ^6.1.14
+
+  intl: ^0.18.1
+>>>>>>> Stashed changes
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+<<<<<<< Updated upstream
+=======
+  
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+>>>>>>> Stashed changes
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -51,6 +79,7 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+<<<<<<< Updated upstream
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
@@ -87,3 +116,6 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+=======
+  uses-material-design: true
+>>>>>>> Stashed changes

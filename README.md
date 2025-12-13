@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 # flutter_application_2
+=======
+# flutter_application_7
+>>>>>>> Stashed changes
 
 A new Flutter project.
 

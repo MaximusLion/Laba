@@ -32,12 +32,15 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
+<<<<<<< Updated upstream
 /web 
 /macos 
 /linux
 /android 
 /ios
 /.vscode
+=======
+>>>>>>> Stashed changes
 
 # Symbolication related
 app.*.symbols

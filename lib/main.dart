@@ -1,7 +1,28 @@
 import 'package:flutter/material.dart';
+<<<<<<< Updated upstream
+=======
+import 'package:hive_flutter/hive_flutter.dart';
+import 'screens/home_screen.dart';
+import 'models/weather_model.dart';
+import 'models/calculation_model.dart';
+>>>>>>> Stashed changes
 
-void main() {
-  runApp(MyApp());
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  
+  await Hive.initFlutter();
+  
+  if (!Hive.isAdapterRegistered(0)) {
+    Hive.registerAdapter(WeatherDataAdapter());
+  }
+  if (!Hive.isAdapterRegistered(1)) {
+    Hive.registerAdapter(CalculationDataAdapter());
+  }
+  
+  await Hive.openBox<WeatherData>('weather_history');
+  await Hive.openBox<CalculationData>('calculation_history');
+  
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -10,6 +31,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+<<<<<<< Updated upstream
       home: Scaffold(
         appBar: AppBar(
           
@@ -110,6 +132,15 @@ class MyHomePage extends StatelessWidget {
         ],
       ),
       )
+=======
+      title: 'Погода и индекс жары',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+        useMaterial3: true,
+      ),
+      home: const HomeScreen(),
+      debugShowCheckedModeBanner: false,
+>>>>>>> Stashed changes
     );
   }
 }
