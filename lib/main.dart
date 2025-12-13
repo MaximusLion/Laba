@@ -1,4 +1,11 @@
 import 'package:flutter/material.dart';
+<<<<<<< Updated upstream
+=======
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'cubit/images_cubit.dart';
+import 'requests/api_client.dart';
+import 'screens/home_screen.dart';
+>>>>>>> Stashed changes
 
 void main() {
   runApp(MyApp());
@@ -10,6 +17,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+<<<<<<< Updated upstream
       home: Scaffold(
         appBar: AppBar(
           
@@ -110,6 +118,17 @@ class MyHomePage extends StatelessWidget {
         ],
       ),
       )
+=======
+      title: 'Image Gallery',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+        useMaterial3: true,
+      ),
+      home: BlocProvider(
+        create: (context) => ImagesCubit(apiClient: ApiClient()),
+        child: const HomeScreen(),
+      ),
+>>>>>>> Stashed changes
     );
   }
 }
